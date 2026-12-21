@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0 - 2026-12-21
+
+- Update the original French text: the amputation sentence now refers to the months that followed the 7 October attack and to more than a thousand Palestinian children, « générations futures » becomes « générations qui viennent », and « Portez » becomes « Portons ».
+- Carry these changes into `index.html` and the English, Chinese and pinyin translations.
+
 ## 1.4.0 - 2026-11-19
 
 - Add a social preview to `index.html`: the Palestinian flag as the Open Graph and Twitter image, a large Twitter card, `og:url`, `og:site_name` and a canonical link.
